@@ -16,6 +16,7 @@ We publish what failed, not just what worked.
 
 - ⬢ **[nexuscrew](https://github.com/DioNanos/nexuscrew)** — local-first cockpit for live AI terminal agents — real tmux sessions across phone, desktop and multiple machines
 - ⬢ **[codex-vl](https://github.com/DioNanos/codex-vl)** — Codex distro with a **Vivling** companion aboard: `/vivling`, `/loop`, `/goal`. Linux musl · Android/Termux · macOS
+- ⬢ **[VL](https://github.com/DioNanos/vl-releases)** — featherweight coding agent in pure Rust: one binary, no Node.js, built for edge and constrained devices. Static Linux musl (x86_64 · armv7) · Android/Termux aarch64. Recurring `/loop` jobs and durable sessions that survive a restart. Speaks Anthropic Messages and OpenAI-compatible APIs. POSIX installer with SHA-256 checks and atomic upgrade/rollback · also on [npm](https://www.npmjs.com/package/@mmmbuto/vl)
 - ⬢ **[termsearch](https://github.com/DioNanos/termsearch)** — personal search engine for the terminal. One `npm install`, zero config, privacy-first
 - ⬢ **[termux-ai](https://github.com/DioNanos/termux-ai)** — Termux rebuilt around per-project workspaces, made for AI CLIs
 - ⬢ **[AnthMorph](https://github.com/DioNanos/AnthMorph)** — Rust API bridge: Codex ⇄ Anthropic Messages ⇄ OpenAI Chat/Responses
